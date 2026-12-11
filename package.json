@@ -1,0 +1,35 @@
+﻿{
+  "name": "yks-puan-hesaplama",
+  "version": "1.0.0",
+  "description": "ÖSYM katsayılarıyla YKS (TYT, AYT, YDT) net, OBP, kırık OBP telafi ve YÖK sıralama barajı hesaplama kütüphanesi",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netledim/yks-puan-hesaplama.git"
+  },
+  "homepage": "https://netledim.com/araclar",
+  "bugs": {
+    "url": "https://github.com/netledim/yks-puan-hesaplama/issues"
+  },
+  "keywords": [
+    "yks",
+    "tyt",
+    "ayt",
+    "ydt",
+    "obp",
+    "osym",
+    "yok-atlas",
+    "yks-puan-hesaplama",
+    "turkiye",
+    "netledim"
+  ],
+  "author": "Netledim <info@netledim.com> (https://netledim.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
